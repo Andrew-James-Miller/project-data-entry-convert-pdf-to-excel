@@ -1,0 +1,22 @@
+0,1,2,3
+Service Description,Amount (without VAT),Quantity,Total Amount
+Basic Fee wmView,130.0,1,130.0
+Basis fee for additional user accounts,10.0,0,0.0
+Basic Fee wmPos,50.0,0,0.0
+Basic Fee wmGuide,1000.0,0,0.0
+Change of user accounts,10.0,0,0.0
+Transaction Fee T1,0.58,14,8.12
+Transaction Fee T2,0.7,0,0.0
+Transaction Fee T3,1.5,162,243.0
+Transaction Fee T4,0.5,0,0.0
+Transaction Fee T5,0.8,0,0.0
+Transaction Fee T6,1.8,0,0.0
+Transaction Fee G1,0.3,0,0.0
+Transaction Fee G2,0.3,0,0.0
+Transaction Fee G3,0.4,0,0.0
+Transaction Fee G4,0.4,0,0.0
+Transaction Fee G5,0.3,0,0.0
+Transaction Fee G6,0.3,0,0.0
+,Total,,381.12
+,VAT 19 %,,72.41
+,Gross Amount incl. VAT,,453.53
